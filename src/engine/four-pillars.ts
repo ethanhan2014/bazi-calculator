@@ -56,7 +56,7 @@ export function calculateHourPillar(hourBranchIdx: number, dayStem: HeavenlyStem
 
 export function calculateFourPillars(
   year: number, month: number, day: number,
-  hourBranchIdx: number, earlyZi?: boolean
+  hourBranchIdx: number, _earlyZi?: boolean
 ): BaziChart {
   const date = new Date(Date.UTC(year, month - 1, day))
 
