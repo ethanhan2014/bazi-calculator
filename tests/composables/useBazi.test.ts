@@ -21,10 +21,10 @@ describe('useBazi composable', () => {
 
     expect(r.chart.year).toEqual({ stem: '己', branch: '巳' })
     expect(r.chart.month).toEqual({ stem: '丁', branch: '丑' })
-    expect(r.chart.day).toEqual({ stem: '庚', branch: '子' })
-    expect(r.chart.hour).toEqual({ stem: '戊', branch: '寅' })
+    expect(r.chart.day).toEqual({ stem: '壬', branch: '辰' })
+    expect(r.chart.hour).toEqual({ stem: '壬', branch: '寅' })
 
-    expect(r.fiveElements.dayMasterElement).toBe('金')
+    expect(r.fiveElements.dayMasterElement).toBe('水')
     expect(['旺', '弱']).toContain(r.fiveElements.dayMasterStrength)
     expect(r.fiveElements.favorableElements).toHaveLength(2)
 

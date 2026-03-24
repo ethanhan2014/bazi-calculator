@@ -28,9 +28,10 @@ export function calculateMonthPillar(date: Date): Pillar {
 export function calculateDayPillar(date: Date): Pillar {
   const jdn = gregorianToJDN(date.getUTCFullYear(), date.getUTCMonth() + 1, date.getUTCDate())
 
-  // Reference: 1990-01-27 = 庚子日 (stem=庚(6), branch=子(0))
-  const refJDN = gregorianToJDN(1990, 1, 27)
-  const refStemIdx = 6  // 庚
+  // Reference: 1984-05-18 = 壬子日 (stem=壬(8), branch=子(0))
+  // Verified against multiple authoritative 万年历 sources
+  const refJDN = gregorianToJDN(1984, 5, 18)
+  const refStemIdx = 8  // 壬
   const refBranchIdx = 0 // 子
 
   const dayDiff = jdn - refJDN
