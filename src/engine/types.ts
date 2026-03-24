@@ -47,10 +47,24 @@ export interface FateCycle {
   branch: EarthlyBranch
 }
 
+export interface TransitPillar {
+  pillar: Pillar
+  tenGod: TenGod
+  nayin: string
+}
+
+export interface CurrentTransits {
+  year: TransitPillar
+  month: TransitPillar
+  day: TransitPillar
+  date: string
+}
+
 export interface FullChart {
   chart: BaziChart
   fiveElements: FiveElementAnalysis
   tenGods: Record<string, TenGod>
   fateCycles: FateCycle[]
   nayin: { year: string; month: string; day: string; hour: string }
+  transits: CurrentTransits | null
 }

@@ -35,5 +35,12 @@ describe('useBazi composable', () => {
     expect(r.nayin.month).toBeTruthy()
     expect(r.nayin.day).toBeTruthy()
     expect(r.nayin.hour).toBeTruthy()
+
+    // Current transits (流年/流月/流日)
+    expect(r.transits).not.toBeNull()
+    expect(r.transits!.year.pillar.stem).toBeTruthy()
+    expect(r.transits!.month.pillar.stem).toBeTruthy()
+    expect(r.transits!.day.pillar.stem).toBeTruthy()
+    expect(r.transits!.date).toContain('年')
   })
 })

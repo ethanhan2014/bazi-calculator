@@ -4,6 +4,7 @@ import BirthInput from './components/BirthInput.vue'
 import FourPillars from './components/FourPillars.vue'
 import FiveElements from './components/FiveElements.vue'
 import MajorFateCycles from './components/MajorFateCycles.vue'
+import CurrentTransits from './components/CurrentTransits.vue'
 
 const { year, month, day, hourBranchIndex, gender, earlyZi, result, calculate } = useBazi()
 
@@ -43,6 +44,7 @@ function onCalculate(data: { year: number; month: number; day: number; hourBranc
       <FourPillars :chart="result.chart" :ten-gods="result.tenGods" :nayin="result.nayin" />
       <FiveElements :analysis="result.fiveElements" />
       <MajorFateCycles :cycles="result.fateCycles" />
+      <CurrentTransits v-if="result.transits" :transits="result.transits" />
     </div>
 
     <!-- Footer -->
